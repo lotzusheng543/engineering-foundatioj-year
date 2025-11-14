@@ -1,4 +1,4 @@
-# 🚤 Riverboat Simulation App
+# 🚤 Riverboat Simulation App foundation year sem 2
 The Riverboat Simulation App is a Python-based program designed to help users, particularly Engineering Foundation Year students, understand the concepts of vectors and projectiles by simulating a boat crossing a river. The application aims to enhance understanding of how different forces result in varying velocities and how to predict a boat's movement and arrival time.
 
 ---
